@@ -1,0 +1,126 @@
+{
+  "trips": [
+    {
+      "id": "1",
+      "status": "Proposal Sent",
+      "title": "Banff National Park Adventure",
+      "dates": {
+        "start": "16-01-2024",
+        "end": "20-01-2024"
+      },
+      "participants": [
+        { "name": "Emily Clarke", "avatar_url": "https://newprofilepic.photo-cdn.net//assets/images/article/profile.jpg?90af0c8" },
+        { "name": "Nina Müller", "avatar_url": "https://t4.ftcdn.net/jpg/06/08/55/73/360_F_608557356_ELcD2pwQO9pduTRL30umabzgJoQn5fnd.jpg" },
+        { "name": "Sofia Rossi", "avatar_url": "https://images.ctfassets.net/h6goo9gw1hh6/2sNZtFAWOdP1lmQ33VwRN3/24e953b920a9cd0ff2e1d587742a2472/1-intro-photo-final.jpg?w=1200&h=992&fl=progressive&q=70&fm=jpg" },
+        { "name": "Elena Petrova", "avatar_url": "https://media.istockphoto.com/id/1285124274/photo/middle-age-man-portrait.jpg?s=612x612&w=0&k=20&c=D14m64UChVZyRhAr6MJW3guo7MKQbKvgNVdKmsgQ_1g=" },
+        { "name": "Lars Jensen", "avatar_url": "https://media.istockphoto.com/id/1300512215/photo/headshot-portrait-of-smiling-ethnic-businessman-in-office.jpg?s=612x612&w=0&k=20&c=QjebAlXBgee05B3rcLDAtOaMtmdLjtZ5Yg9IJoiy-VY=" }
+      ],
+      "unfinished_tasks": 4,
+      "cover_image": "https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=800&q=80"
+    },
+    {
+      "id": "2",
+      "status": "Pending Approval",
+      "title": "Santorini Dream Escape",
+      "dates": {
+        "start": "16-01-2024",
+        "end": "20-01-2024"
+      },
+      "participants": [
+        { "name": "Nina Müller", "avatar_url": "https://t4.ftcdn.net/jpg/06/08/55/73/360_F_608557356_ELcD2pwQO9pduTRL30umabzgJoQn5fnd.jpg" },
+        { "name": "Sofia Rossi", "avatar_url": "https://images.ctfassets.net/h6goo9gw1hh6/2sNZtFAWOdP1lmQ33VwRN3/24e953b920a9cd0ff2e1d587742a2472/1-intro-photo-final.jpg?w=1200&h=992&fl=progressive&q=70&fm=jpg" },
+        { "name": "Elena Petrova", "avatar_url": "https://media.istockphoto.com/id/1285124274/photo/middle-age-man-portrait.jpg?s=612x612&w=0&k=20&c=D14m64UChVZyRhAr6MJW3guo7MKQbKvgNVdKmsgQ_1g=" },
+        { "name": "Lars Jensen", "avatar_url": "https://media.istockphoto.com/id/1300512215/photo/headshot-portrait-of-smiling-ethnic-businessman-in-office.jpg?s=612x612&w=0&k=20&c=QjebAlXBgee05B3rcLDAtOaMtmdLjtZ5Yg9IJoiy-VY=" }
+      
+      ],
+      "unfinished_tasks": 4,
+      "cover_image": "https://images.unsplash.com/photo-1465156799763-2c087c332922?auto=format&fit=crop&w=800&q=80"
+    },
+    {
+      "id": "3",
+      "status": "Ready for travel",
+      "title": "Maldives Island Retreat",
+      "dates": {
+        "start": "16-01-2024",
+        "end": "20-01-2024"
+      },
+      "participants": [
+        { "name": "Lars Jensen", "avatar_url": "https://media.istockphoto.com/id/1300512215/photo/headshot-portrait-of-smiling-ethnic-businessman-in-office.jpg?s=612x612&w=0&k=20&c=QjebAlXBgee05B3rcLDAtOaMtmdLjtZ5Yg9IJoiy-VY=" }
+      
+      ],
+      "unfinished_tasks": 4,
+      "cover_image": "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=800&q=80"
+    },
+    {
+      "id": "4",
+      "status": "Proposal Sent",
+      "title": "Paris Getaway",
+      "dates": {
+        "start": "16-01-2024",
+        "end": "20-01-2024"
+      },
+      "participants": [
+        { "name": "Elena Petrova", "avatar_url": "https://media.istockphoto.com/id/1285124274/photo/middle-age-man-portrait.jpg?s=612x612&w=0&k=20&c=D14m64UChVZyRhAr6MJW3guo7MKQbKvgNVdKmsgQ_1g=" },
+        { "name": "Lars Jensen", "avatar_url": "https://media.istockphoto.com/id/1300512215/photo/headshot-portrait-of-smiling-ethnic-businessman-in-office.jpg?s=612x612&w=0&k=20&c=QjebAlXBgee05B3rcLDAtOaMtmdLjtZ5Yg9IJoiy-VY=" }
+      
+      ],
+      "unfinished_tasks": 4,
+      "cover_image": "https://images.unsplash.com/photo-1465101046530-73398c7f28ca?auto=format&fit=crop&w=800&q=80"
+    },
+    {
+      "id": "5",
+      "status": "Pending Approval",
+      "title": "Venice Canal Experience",
+      "dates": {
+        "start": "16-01-2024",
+        "end": "20-01-2024"
+      },
+      "participants": [
+        { "name": "Emily Clarke", "avatar_url": "https://newprofilepic.photo-cdn.net//assets/images/article/profile.jpg?90af0c8" },
+        { "name": "Nina Müller", "avatar_url": "https://t4.ftcdn.net/jpg/06/08/55/73/360_F_608557356_ELcD2pwQO9pduTRL30umabzgJoQn5fnd.jpg" },
+        { "name": "Sofia Rossi", "avatar_url": "https://images.ctfassets.net/h6goo9gw1hh6/2sNZtFAWOdP1lmQ33VwRN3/24e953b920a9cd0ff2e1d587742a2472/1-intro-photo-final.jpg?w=1200&h=992&fl=progressive&q=70&fm=jpg" },
+        { "name": "Elena Petrova", "avatar_url": "https://media.istockphoto.com/id/1285124274/photo/middle-age-man-portrait.jpg?s=612x612&w=0&k=20&c=D14m64UChVZyRhAr6MJW3guo7MKQbKvgNVdKmsgQ_1g=" },
+        { "name": "Lars Jensen", "avatar_url": "https://media.istockphoto.com/id/1300512215/photo/headshot-portrait-of-smiling-ethnic-businessman-in-office.jpg?s=612x612&w=0&k=20&c=QjebAlXBgee05B3rcLDAtOaMtmdLjtZ5Yg9IJoiy-VY=" }
+      
+      ],
+      "unfinished_tasks": 4,
+      "cover_image": "https://images.unsplash.com/photo-1444065381814-865dc9da92c0?auto=format&fit=crop&w=800&q=80"
+    },
+    {
+      "id": "6",
+      "status": "Ready for travel",
+      "title": "Tokyo City Lights Tour",
+      "dates": {
+        "start": "16-01-2024",
+        "end": "20-01-2024"
+      },
+      "participants": [
+        { "name": "Emily Clarke", "avatar_url": "https://newprofilepic.photo-cdn.net//assets/images/article/profile.jpg?90af0c8" },
+        { "name": "Nina Müller", "avatar_url": "https://t4.ftcdn.net/jpg/06/08/55/73/360_F_608557356_ELcD2pwQO9pduTRL30umabzgJoQn5fnd.jpg" },
+        { "name": "Sofia Rossi", "avatar_url": "https://images.ctfassets.net/h6goo9gw1hh6/2sNZtFAWOdP1lmQ33VwRN3/24e953b920a9cd0ff2e1d587742a2472/1-intro-photo-final.jpg?w=1200&h=992&fl=progressive&q=70&fm=jpg" },
+        { "name": "Elena Petrova", "avatar_url": "https://media.istockphoto.com/id/1285124274/photo/middle-age-man-portrait.jpg?s=612x612&w=0&k=20&c=D14m64UChVZyRhAr6MJW3guo7MKQbKvgNVdKmsgQ_1g=" },
+        { "name": "Lars Jensen", "avatar_url": "https://media.istockphoto.com/id/1300512215/photo/headshot-portrait-of-smiling-ethnic-businessman-in-office.jpg?s=612x612&w=0&k=20&c=QjebAlXBgee05B3rcLDAtOaMtmdLjtZ5Yg9IJoiy-VY=" }
+      
+      ],
+      "unfinished_tasks": 4,
+      "cover_image": "https://media.istockphoto.com/id/1330558677/photo/kabukicho-shinjuku-at-night.jpg?s=612x612&w=0&k=20&c=PPjOb5B9x7OMwgWUSrit14JALY8Zrbi2KD2rBP5SYe8="
+    },
+    {
+      "id": "7",
+      "status": "Pending Approval",
+      "title": "New York Urban Adventure",
+      "dates": {
+        "start": "16-01-2024",
+        "end": "20-01-2024"
+      },
+      "participants": [
+        { "name": "Sofia Rossi", "avatar_url": "https://images.ctfassets.net/h6goo9gw1hh6/2sNZtFAWOdP1lmQ33VwRN3/24e953b920a9cd0ff2e1d587742a2472/1-intro-photo-final.jpg?w=1200&h=992&fl=progressive&q=70&fm=jpg" },
+        { "name": "Elena Petrova", "avatar_url": "https://media.istockphoto.com/id/1285124274/photo/middle-age-man-portrait.jpg?s=612x612&w=0&k=20&c=D14m64UChVZyRhAr6MJW3guo7MKQbKvgNVdKmsgQ_1g=" },
+        { "name": "Lars Jensen", "avatar_url": "https://media.istockphoto.com/id/1300512215/photo/headshot-portrait-of-smiling-ethnic-businessman-in-office.jpg?s=612x612&w=0&k=20&c=QjebAlXBgee05B3rcLDAtOaMtmdLjtZ5Yg9IJoiy-VY=" }
+      
+      ],
+      "unfinished_tasks": 4,
+      "cover_image": "https://images.unsplash.com/photo-1454023492550-5696f8ff10e1?auto=format&fit=crop&w=800&q=80"
+    }
+  ]
+}
